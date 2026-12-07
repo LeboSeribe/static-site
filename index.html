@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Online CV of Olebogeng Seribe, Data Scientist">
+    <title>Olebogeng Seribe | Online CV</title>
+    <style>
+        :root {
+            --bg: #f4f6f9;
+            --card: #ffffff;
+            --text: #1d2733;
+            --muted: #5d6b7a;
+            --primary: #1f3a5f;
+            --accent: #e0a800;
+            --chip: #e6edf5;
+        }
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg: #11161d;
+                --card: #1a222c;
+                --text: #e8edf2;
+                --muted: #9aa8b6;
+                --primary: #6fa3e0;
+                --accent: #f0c040;
+                --chip: #263444;
+            }
+        }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background: var(--bg);
+        }
+        a { color: var(--primary); }
+        .hero {
+            background: linear-gradient(135deg, #1f3a5f, #2f5d93);
+            color: #fff;
+            padding: 48px 20px 56px;
+            text-align: center;
+        }
+        .avatar {
+            width: 128px;
+            height: 128px;
+            border-radius: 50%;
+            border: 4px solid var(--accent);
+            background: #ffffff22;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.6rem;
+            font-weight: 700;
+            margin: 0 auto 16px;
+            object-fit: cover;
+        }
+        .hero h1 { margin: 0; font-size: 2.2rem; }
+        .hero p { margin: 6px 0 20px; font-size: 1.15rem; opacity: 0.9; }
+        .links { display: flex; gap: 10px; justify-content: center;
+                 flex-wrap: wrap; }
+        .btn {
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 20px;
+            background: var(--accent);
+            color: #1d2733;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .btn.outline { background: transparent; color: #fff;
+                       border: 2px solid #fff; }
+        nav {
+            position: sticky;
+            top: 0;
+            background: var(--card);
+            box-shadow: 0 1px 4px #0003;
+            display: flex;
+            gap: 18px;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 10px;
+            z-index: 10;
+        }
+        nav a { text-decoration: none; font-weight: 600; }
+        main { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+        section {
+            background: var(--card);
+            border-radius: 10px;
+            padding: 22px 26px;
+            margin-bottom: 20px;
+            box-shadow: 0 1px 4px #0002;
+        }
+        h2 {
+            margin-top: 0;
+            color: var(--primary);
+            border-bottom: 3px solid var(--accent);
+            display: inline-block;
+            padding-bottom: 2px;
+        }
+        .chips { list-style: none; padding: 0; display: flex;
+                 flex-wrap: wrap; gap: 8px; }
+        .chips li { background: var(--chip); padding: 5px 14px;
+                    border-radius: 16px; font-size: 0.95rem; }
+        .item { margin-bottom: 18px; }
+        .item h3 { margin: 0; }
+        .item .when { color: var(--muted); font-size: 0.9rem; }
+        .item ul { margin: 6px 0 0; padding-left: 20px; }
+        .contact dl { display: grid; grid-template-columns: 90px minmax(0, 1fr);
+                      gap: 6px 12px; margin: 0; }
+        .contact dt { font-weight: 700; }
+        .contact dd { margin: 0; overflow-wrap: anywhere; }
+        footer { text-align: center; color: var(--muted);
+                 padding: 20px; font-size: 0.9rem; }
+        @media print {
+            nav, .links { display: none; }
+            .hero { color: #000; background: none; }
+            section { box-shadow: none; border: 1px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <!-- To use a real photo: delete the avatar div below and use
+         <img class="avatar" src="photo.jpg" alt="Photo of Olebogeng Seribe">
+         (upload photo.jpg to the repository next to index.html) -->
+    <div class="avatar" aria-hidden="true">OS</div>
+    <h1>Olebogeng Seribe</h1>
+    <p>Data Scientist &middot; Johannesburg, South Africa</p>
+    <div class="links">
+        <a class="btn" href="mailto:seribeolebogeng@gmail.com">Email me</a>
+        <a class="btn outline"
+           href="https://www.linkedin.com/in/olebogeng-seribe-5a2084149/">LinkedIn</a>
+        <a class="btn outline" href="https://github.com/LeboSeribe">GitHub</a>
+    </div>
+</header>
+
+<nav aria-label="Page sections">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main>
+
+    <section id="about">
+        <h2>About me</h2>
+        <p>
+            I am a data scientist based in Johannesburg, working in the
+            insurance industry. Since 2019 I have turned large, messy data
+            into models, campaigns and reports that the business can act on,
+            from propensity models for premium collections to automated
+            reporting for pricing teams.
+        </p>
+        <p>
+            I enjoy the full journey from extracting and wrangling data to
+            building a model and explaining the result clearly to
+            stakeholders such as actuaries, underwriters and campaign
+            managers. I am at my best when a technical result has to be
+            turned into a practical business decision.
+        </p>
+        <p>
+            I am now broadening my skills in software engineering
+            (Python, Django and REST APIs) through the HyperionDev bootcamp,
+            with the goal of building clean, tested, production-ready
+            data-driven applications.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills and competencies</h2>
+        <ul class="chips">
+            <li>Python</li>
+            <li>SAS</li>
+            <li>Data wrangling</li>
+            <li>Data extraction and processing</li>
+            <li>Statistical analysis (Python and SAS)</li>
+            <li>Machine learning</li>
+            <li>Feature engineering</li>
+            <li>Propensity modelling</li>
+            <li>Text analytics</li>
+            <li>Report automation</li>
+            <li>Object-oriented programming</li>
+            <li>Microsoft Excel, Word and PowerPoint</li>
+            <li>Stakeholder collaboration</li>
+        </ul>
+        <p class="when">
+            Feature engineering techniques: imputation, handling outliers,
+            binning, log transforms, one-hot encoding and feature splitting.
+        </p>
+    </section>
+
+    <section id="experience">
+        <h2>Work experience</h2>
+        <div class="item">
+            <h3>Data Scientist, Standard Insurance Limited (Pricing)</h3>
+            <div class="when">Sep 2023 to Present &middot; Johannesburg, South Africa</div>
+            <ul>
+                <li>Analyses large datasets to identify patterns and trends.</li>
+                <li>Works with actuaries and underwriters to monitor Key Risk
+                    Indicators for pricing strategies and risk assessment.</li>
+                <li>Automates reports to support stakeholders.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>Data Scientist, Telesure Investment Holdings</h3>
+            <div class="when">Jun 2020 to Aug 2023 &middot; Johannesburg, South Africa</div>
+            <ul>
+                <li>Worked with the business to run insurance campaigns that
+                    increased sales, and produced the statistics that measured
+                    their performance.</li>
+                <li>Built a propensity model to improve the effectiveness of
+                    interventions for premium collections, and reported on its
+                    performance.</li>
+                <li>Extracted and wrangled data for each campaign.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>Junior Data Scientist, Umuzi.org</h3>
+            <div class="when">Sep 2019 to May 2020 &middot; Johannesburg, South Africa</div>
+            <ul>
+                <li>Gained hands-on experience with different models, data
+                    visualisation and the statistics used in modelling.</li>
+                <li>Part of the candidate recommender team: trained and
+                    compared models to find the best candidates for
+                    learnerships.</li>
+                <li>Python and object-oriented programming.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>Tutor, Wits University Res Life</h3>
+            <div class="when">Feb 2018 to Oct 2018 &middot; Johannesburg, South Africa</div>
+            <ul>
+                <li>Mentored first-year students.</li>
+                <li>Tutored first-year Algebra and Economics.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <div class="item">
+            <h3>Software Engineering bootcamp, HyperionDev</h3>
+            <div class="when">In progress</div>
+            <ul>
+                <li>Python, Django, REST APIs, testing and Git.</li>
+            </ul>
+        </div>
+        <div class="item">
+            <h3>Postgraduate Diploma in IT Management, Mancosa</h3>
+            <div class="when">2023</div>
+        </div>
+        <div class="item">
+            <h3>National Certificate in Information Technology (System
+                Development), NQF 5, Umuzi.org</h3>
+            <div class="when">Sep 2019 to Jun 2020 &middot; SAQA ID 48872</div>
+        </div>
+        <div class="item">
+            <h3>Bachelor of Economic Science, University of the
+                Witwatersrand</h3>
+            <div class="when">2015 to 2018</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <div class="item">
+            <h3>BI Propensity Model</h3>
+            <p>A propensity model that estimates how likely a client is to
+               pay after missing a first premium attempt, so the business can
+               time its intervention and collect premiums in the expected
+               period.</p>
+        </div>
+        <div class="item">
+            <h3>Candidate Recommender</h3>
+            <p>At Umuzi, thousands of applications arrived each intake. We
+               built an AI model that recommends the best candidates using
+               several evaluation methods.</p>
+        </div>
+        <div class="item">
+            <h3>Text Analytics</h3>
+            <p>A system that classifies and routes customer emails about
+               cancellations and complaints to the right departments. It cuts
+               manual processing time and supports customer retention while
+               respecting data privacy and compliance.</p>
+        </div>
+        <div class="item">
+            <h3>Leading Campaigns</h3>
+            <p>Extracted and wrangled the data (in SAS) for client-specific
+               short-term insurance and business intelligence campaigns run
+               daily.</p>
+        </div>
+        <div class="item">
+            <h3>Commission Structure</h3>
+            <p>Designed and presented a commission structure and showed how
+               an effective incentive model improves agent performance,
+               aligns with business goals and supports profitability.</p>
+        </div>
+        <!-- Optional: add links to blog posts or articles you wrote here. -->
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact me</h2>
+        <dl>
+            <dt>Name</dt><dd>Olebogeng Seribe</dd>
+            <dt>Phone</dt><dd><a href="tel:+27713784449">+27 71 378 4449</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:seribeolebogeng@gmail.com">seribeolebogeng@gmail.com</a></dd>
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/olebogeng-seribe-5a2084149/">linkedin.com/in/olebogeng-seribe-5a2084149</a></dd>
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/LeboSeribe">github.com/LeboSeribe</a></dd>
+        </dl>
+    </section>
+
+</main>
+
+<footer>&copy; 2026 Olebogeng Seribe. Built with HTML and CSS and hosted on
+    GitHub Pages.</footer>
+
+</body>
+</html>
